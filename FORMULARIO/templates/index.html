@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Configuración del documento y recursos -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    
+    <title>CANACOPE Monterrey</title>
+</head>
+<body>
+ 
+    <!-- Contenido principal y bienvenida -->
+    <main class="contenido">
+        <section class="bienvenida">
+            <div class="texto">
+                <h1>CANACOPE MONTERREY</h1>
+                <h2>camara nacional de comercio en pequeño</h2>
+                <p>
+                    Consulta y administra tus servicios de forma rápida y segura.
+                    Descarga tu certificado, genera tu boucher de pago y consulta tu historial de pagos.
+                </p>
+            </div>
+            <div class="imagen">
+                <img src="{{ url_for('static', filename='img/logo.png') }}" alt="Logo CANACOPE">
+            </div>
+        </section>
+
+        <!-- Tarjetas de servicios disponibles -->
+        <section class="tarjetas">
+            <div class="card">
+                <div class="icono">📄</div>
+                <h3>Certificado</h3>
+                <p>Descarga tu certificado.</p>
+                <button onclick="window.location.href='/formulario'">
+                    Empezar
+                </button>
+            </div>
+
+            <div class="card">
+                <div class="icono">💳</div>
+                <h3>Generar Boucher</h3>
+                <p>Obtén tu boucher para realizar el pago de tu afiliación.</p>
+                <button onclick="window.location.href='/formulario'">Empezar</button>
+            </div>
+
+            <div class="card">
+                <div class="icono">📜</div>
+                <h3>Historial de Pagos</h3>
+                <p>Consulta todos los pagos realizados anteriormente.</p>
+                <button onclick="window.location.href='/his'">Consultar</button>
+                
+            </div>
+        </section>
+    </main>
+
+    <!-- Información de contacto y ubicación flotante -->
+    <button id="btnInfo" class="btn-info">📍</button>
+    <div id="infoCanacope" class="info-canacope">
+        <h2>📍 CANACOPE Monterrey</h2>
+        <hr>
+        <button id="btnInfo" class="btn-info">📌</button>
+        <p><strong>📌 Dirección:</strong><br>
+        Av. Padre Mier #337<br>
+        Monterrey, Nuevo León</p>
+
+        <p><strong>📞 Teléfono:</strong><br>
+        (81) 3099-4919</p>
+
+        <p><strong>📧 Correo:</strong><br>
+        contacto@canacope.org.mx</p>
+
+        <p><strong>🕒 Horario:</strong><br>
+        Lunes a Viernes<br>
+        8:00 AM - 5:00 PM</p>
+
+        <!-- Script para alternar la visibilidad de la ventana de información -->
+        <script>
+            const boton = document.getElementById("btnInfo");
+            const cuadro = document.getElementById("infoCanacope");
+
+            boton.onclick = function(){
+                if(cuadro.style.display == "block"){
+                    cuadro.style.display = "none";
+                } else {
+                    cuadro.style.display = "block";
+                }
+            }
+        </script>
+    </div>
+</body>
+</html>

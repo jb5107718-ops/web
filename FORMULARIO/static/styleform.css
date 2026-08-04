@@ -1,0 +1,177 @@
+/* ==========================================================================
+   1. ESTILOS GENERALES Y BASE (Abarca todo el documento)
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #eef3f9;
+    padding: 40px;
+}
+
+/* ==========================================================================
+   2. TARJETA Y ENCABEZADOS DE FORMULARIO (Abarca .form-card, h2 y .subtitle)
+   ========================================================================== */
+.form-card {
+    max-width: 950px;
+    margin: auto;
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, .12);
+}
+
+h2 {
+    color: #1d4f91;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 35px;
+    font-size: 16px;
+}
+
+/* ==========================================================================
+   3. SECCIONES Y DISPOSICIÓN DE CAMPOS (Abarca .section-title y .form-row)
+   ========================================================================== */
+.section-title {
+    margin-top: 35px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    color: #1d4f91;
+    font-weight: bold;
+    border-left: 6px solid #1d62b5;
+    padding-left: 12px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+/* Los divs internos dentro de .form-row actúan automáticamente como columnas */
+.form-row > div {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ==========================================================================
+   4. ESTILOS DE ETIQUETAS E INPUTS (Abarca label, input, textarea, select)
+   ========================================================================== */
+label {
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #444;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #d6dce5;
+    background: #fafbfc;
+    font-size: 15px;
+    transition: .30s;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+input:hover,
+textarea:hover,
+select:hover {
+    border-color: #2f80ed;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #1d62b5;
+    background: #fff;
+    box-shadow: 0 0 12px rgba(29, 98, 181, .18);
+}
+
+input[type=file] {
+    padding: 10px;
+    background: #f1f5fb;
+}
+
+/* ==========================================================================
+   5. BOTÓN DE ENVÍO DE FORMULARIO (Abarca .btn-submit)
+   ========================================================================== */
+.btn-submit {
+    width: 100%;
+    margin-top: 35px;
+    padding: 16px;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #1d62b5, #2f80ed);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .35s;
+}
+
+.btn-submit:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 25px rgba(29, 98, 181, .35);
+}
+
+/* ==========================================================================
+   6. BOTÓN FLOTANTE INICIO (Abarca .inicio-fijo)
+   ========================================================================== */
+.inicio-fijo {
+    position: fixed;
+    top: 1.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 10rem;
+    height: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #225c96, #2f7ac7);
+    color: #fff;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 2rem;
+    box-shadow: 0 .5rem 1.25rem rgba(34, 92, 150, .35);
+    transition: .3s;
+    z-index: 9999;
+}
+
+.inicio-fijo:hover {
+    transform: translateX(-50%) translateY(-0.2rem);
+}
+
+/* ==========================================================================
+   7. DISEÑO ADAPTABLE (Abarca pantallas móviles <= 768px)
+   ========================================================================== */
+@media(max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+
+    .form-card {
+        padding: 25px;
+    }
+
+    .form-row {
+        flex-direction: column;
+    }
+}

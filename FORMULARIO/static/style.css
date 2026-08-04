@@ -1,0 +1,429 @@
+/* ============================= */
+/*      CONTENIDO PRINCIPAL      */
+/* ============================= */
+
+.contenido{
+
+    padding:40px;
+    /* Espacio interno alrededor de todo el contenido */
+    /* Entre mayor sea el número, más separado estará del borde */
+
+}
+
+
+/* ============================= */
+/*      SECCIÓN DE BIENVENIDA    */
+/* ============================= */
+
+.bienvenida{
+
+    display:flex;
+    /* Coloca los elementos uno al lado del otro */
+
+    justify-content:space-between;
+    /* Separa los elementos dejando espacio entre ellos */
+
+    align-items:center;
+    /* Centra los elementos verticalmente */
+
+    background:rgb(252, 252, 252);
+    /* Color del bloque fondo */
+
+    border-radius:25px;
+    /* Redondea las esquinas */
+
+    padding:50px;
+    /* Espacio interno de la caja */
+
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+    /* Agrega una sombra elegante */
+
+}
+
+
+/* ============================= */
+/*      TEXTO DE BIENVENIDA      */
+/* ============================= */
+
+.texto{
+
+    width:55%;
+    /* El texto ocupará el 55% del ancho */
+
+}
+
+
+.texto h1{
+
+    font-size:52px;
+    /* Tamaño del título */
+
+    color:#184A88;
+    /* Color del texto */
+
+    margin-bottom:10px;
+    /* Espacio debajo del título */
+
+}
+
+
+.texto h2{
+
+    color:#4F46E5;
+    /* Color del subtítulo */
+
+    margin-bottom:25px;
+    /* Espacio debajo del subtítulo */
+
+}
+
+
+.texto p{
+
+    font-size:18px;
+    /* Tamaño del párrafo */
+
+    color:#555;
+    /* Color del texto */
+
+    line-height:1.8;
+    /* Espacio entre líneas */
+
+}
+
+/* ============================= */
+/*          IMAGEN               */
+/* ============================= */
+
+.imagen img{
+
+    width:320px;
+    /* Ancho de la imagen */
+
+}
+
+
+/* ============================= */
+/*      CONTENEDOR TARJETAS      */
+/* ============================= */
+
+.tarjetas{
+
+    display:flex;
+    /* Coloca las tarjetas en una fila */
+
+    justify-content:space-between;
+    /* Las distribuye uniformemente */
+
+    margin-top:45px;
+    /* Espacio arriba */
+
+    gap:30px;
+    /* Espacio entre tarjetas */
+
+}
+
+
+/* ============================= */
+/*          TARJETA              */
+/* ============================= */
+
+.card{
+
+    background:white;
+    /* Fondo blanco */
+
+    width:100%;
+    /* Ocupa todo el ancho disponible */
+
+    border-radius:20px;
+    /* Esquinas redondeadas */
+
+    padding:30px;
+    /* Espacio interno */
+
+    text-align:center;
+    /* Centra el contenido */
+
+    box-shadow:0 15px 30px rgba(0,0,0,.08);
+    /* Sombra */
+
+    transition:.3s;
+    /* Animación */
+
+}
+
+
+.card:hover{
+
+    transform:translateY(-10px);
+    /* La tarjeta sube al pasar el mouse */
+
+}
+
+
+/* ============================= */
+/*           ICONO               */
+/* ============================= */
+
+.icono{
+
+    font-size:60px;
+    /* Tamaño del icono */
+
+    margin-bottom:20px;
+    /* Espacio debajo del icono */
+
+}
+
+
+/* ============================= */
+/*     TÍTULO DE TARJETA         */
+/* ============================= */
+
+.card h3{
+
+    color:#184A88;
+    /* Color del título */
+
+    font-size:25px;
+    /* Tamaño del título */
+
+}
+
+
+/* ============================= */
+/*      TEXTO DE TARJETA         */
+/* ============================= */
+
+.card p{
+
+    margin:20px 0;
+    /* Espacio arriba y abajo */
+
+    color:#666;
+    /* Color del texto */
+
+}
+
+
+/* ============================= */
+/*       BOTÓN TARJETA           */
+/* ============================= */
+
+.card button{
+
+    background:#4F46E5;
+    /* Color del botón */
+
+    color:white;
+    /* Color del texto */
+
+    border:none;
+    /* Sin borde */
+
+    padding:12px 35px;
+    /* Tamaño interno */
+
+    border-radius:30px;
+    /* Botón redondeado */
+
+    cursor:pointer;
+    /* Cambia el cursor */
+
+    transition:.3s;
+    /* Animación */
+
+}
+
+
+/* ============================= */
+/*   EFECTO AL PASAR EL MOUSE    */
+/* ============================= */
+
+.card button:hover{
+
+    background:#184A88;
+    /* Cambia el color del botón */
+
+}
+
+/* =============================== */
+/* BOTÓN FLOTANTE */
+/* =============================== */
+
+.btn-info-flotante{
+
+    position:fixed;
+    /* Siempre permanece en la pantalla */
+
+    bottom:25px;
+    /* Distancia desde abajo */
+
+    right:25px;
+    /* Distancia desde la derecha */
+
+    width:65px;
+    height:65px;
+
+    border:none;
+    border-radius:50%;
+
+    background:#184A88;
+    color:white;
+
+    font-size:30px;
+
+    cursor:pointer;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.3);
+
+    transition:.3s;
+
+    z-index:9999;
+    /* Siempre estará encima */
+
+}
+
+.btn-info-flotante:hover{
+
+    background:#0E2F59;
+
+    transform:scale(1.1);
+
+}
+
+
+/* Botón */
+
+.btn-info{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:65px;
+
+    height:65px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#184A88;
+
+    color:white;
+
+    font-size:30px;
+
+    cursor:pointer;
+
+    z-index:9999;
+
+}
+
+
+/* Cuadro */
+
+.info-canacope{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:100px;
+
+    width:320px;
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+    display:none;
+
+    z-index:9998;
+
+}
+
+.info-canacope h2{
+
+    color:#184A88;
+
+    text-align:center;
+
+}
+
+.info-canacope p{
+
+    color:#444;
+
+    line-height:1.6;
+
+}
+
+/* ===== FONDO PRINCIPAL ===== */
+
+body{
+
+    margin:0;
+
+    font-family:'Segoe UI',sans-serif;
+
+    background:
+    radial-gradient(circle at top right, rgba(82,141,255,.25), transparent 35%),
+
+    radial-gradient(circle at bottom left, rgba(30,95,255,.20), transparent 40%),
+
+    radial-gradient(circle at center, rgba(255,255,255,.95), rgba(235,242,255,1));
+
+    background-color:#eef5ff;
+
+}
+/* ===== olas ===== */
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    background:
+
+    radial-gradient(circle at 15% 85%, rgba(53,120,255,.15) 0%, transparent 35%),
+
+    radial-gradient(circle at 90% 20%, rgba(53,120,255,.15) 0%, transparent 35%),
+
+    radial-gradient(circle at 80% 90%, rgba(53,120,255,.18) 0%, transparent 30%);
+
+}
+
+/* ===== lineas elegantes ===== */
+
+body::after{
+
+    content:"";
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    opacity:.35;
+
+    background-image:
+
+    radial-gradient(circle at 0% 100%, transparent 250px, rgba(255,255,255,.7) 252px, transparent 255px),
+
+    radial-gradient(circle at 100% 0%, transparent 300px, rgba(255,255,255,.7) 302px, transparent 305px);
+
+}
